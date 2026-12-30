@@ -1,29 +1,54 @@
-# Python cache
+# Python
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+*.py[cod]
+*.egg-info/
+build/
+dist/
 
 # Virtual environments
+.venv/
 venv/
-.env/
+env/
+
+# Secrets — never commit credentials, keys or local config
 .env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials*.json
+secrets.toml
+.streamlit/secrets.toml
 
-# Streamlit cache
-.streamlit/
+# Streamlit local state (config.toml in this repo is intentional and safe)
+.streamlit/cache/
 
-# Hugging Face cache
+# Model / data artefacts — this project downloads no model and stores no data
+*.bin
+*.pt
+*.pth
+*.onnx
+*.pkl
+*.pickle
 .cache/
 .huggingface/
 
-# Model files (if you later fine-tune)
-*.bin
-*.pt
+# User data and exports
+data/private/
+exports/
+*_results.csv
+!benchmark/results.csv
 
-# OS files
-.DS_Store
-Thumbs.db
+# Tooling
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
 
-# IDE files
+# Editors / OS
 .vscode/
 .idea/
+.DS_Store
+Thumbs.db
