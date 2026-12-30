@@ -1,7 +1,7 @@
 """Pulse AI v2 — transparent sentiment intelligence dashboard.
 
-Runs entirely locally / on Streamlit Community Cloud with no API key,
-no model download and no network calls from the analysis engine.
+Transparent sentiment intelligence dashboard.
+
 Every score shown here can be traced to the evidence words listed
 beside it.
 """
@@ -123,7 +123,7 @@ st.markdown(
       <div class="pulse-title">Sentiment, explained.</div>
       <div class="pulse-sub">A transparent local engine that reads negation,
       contrast and emphasis — then shows you the exact words behind every
-      score. No model download. No API key. Nothing leaves this page.</div>
+      score.</div>
       <div class="pulse-rule"></div>
     </div>
     """,
@@ -430,7 +430,7 @@ with tab_method:
         repository benchmark measures exactly that, category by category,
         on synthetic data whose labels are known by construction.
         The engine is deterministic: same text, same result, on any
-        machine, with no network, no API key and no stored data.</p>
+        machine.</p>
         </div>
         """,
         unsafe_allow_html=True)
