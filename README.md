@@ -17,23 +17,15 @@ then shows the exact words behind every verdict.
 
 [**Benchmark**](#benchmark--measured-with-the-weak-spot-showing) · [**Architecture**](#architecture) · [**Batch analysis**](#batch-analysis) · [**Security posture**](#security-posture) · [**Scope**](#scope)
 
-<br>
-
 | Accuracy (synthetic) | Macro F1 | Examples | Median latency |
 |:---:|:---:|:---:|:---:|
 | **96.8%** | **0.960** | **220** | **0.17 ms / text** |
-
-<br>
 
 <sub>Benchmark figures are measured on synthetic, template-generated data whose labels are known by construction.<br>
 They test the engine's mechanics — with its weakest category reported in plain sight below.<br>
 Latency is machine-dependent; every other figure is deterministic and reproducible.</sub>
 
 </div>
-
-<br>
-<br>
-<br>
 
 ## The idea
 
@@ -46,8 +38,6 @@ Every verdict comes with its evidence: the words that moved it, the modifiers ap
 > *"The design is beautiful and the team was genuinely helpful, but delivery was painfully slow and the price feels hard to justify. Support, to their credit, replied quickly and fixed it."*
 >
 > **Verdict: Positive (+0.36, confidence 72%)** — and here is the whole argument:
-
-<br>
 
 | Word | Contribution | How it was read |
 |---|---:|---|
@@ -62,9 +52,6 @@ The sentence trajectory tells the story the single label hides: sentence one sco
 
 The aspect view separates what a brand team actually acts on: **service +0.67, design +0.43, support +0.31** against **speed −0.45** and **price −0.84**.
 
-<br>
-<br>
-
 ## How it reads
 
 The engine is a curated lexicon with structure rules — small enough to audit line by line, deliberate enough to handle the constructions that break naive word-counting:
@@ -78,9 +65,6 @@ The engine is a curated lexicon with structure rules — small enough to audit l
 - **Aspects** — sentiment is attributed to what it is about (service, support, price, quality, speed, design, reliability, cleanliness, location, communication) by proximity within the same sentence.
 - **Emotion cues** — joy, anger, sadness, fear, trust and surprise shares, labelled heuristic everywhere they appear.
 - **Uncertainty** — mixed signals, single-word evidence, possible sarcasm and factual text with no sentiment words are flagged, and confidence drops accordingly. A neutral verdict on no evidence is reported at 52% confidence, not dressed up as certainty.
-
-<br>
-<br>
 
 ## The mathematics
 
@@ -99,9 +83,6 @@ The compound is labelled **positive** at $\geq +0.08$, **negative** at $\leq -0.
 Confidence combines compound strength, agreement between positive and negative mass, and evidence count, bounded to $[0.50, 0.97]$.
 
 The engine is never certain — and says so.
-
-<br>
-<br>
 
 ## Architecture
 
@@ -133,9 +114,6 @@ pulse-ai/
 └── assets/                 # figures generated from benchmark results
 ```
 
-<br>
-<br>
-
 ## Benchmark — measured, with the weak spot showing
 
 The benchmark is **synthetic by design**: 220 template-generated examples, across ten categories, whose labels are known by construction.
@@ -161,7 +139,6 @@ The weak spot is visible, measured, and deliberately not averaged away.</sub>
 
 </div>
 
-<br>
 <br>
 
 ### Figure 2 — What kinds of mistakes it makes
@@ -203,7 +180,6 @@ The engine under-claims rather than over-claims.</sub>
 </div>
 
 <br>
-<br>
 
 ### Figure 4 — How cleanly the three verdicts separate
 
@@ -240,9 +216,6 @@ Reproduce everything — dataset, results and figures — with one command:
 python scripts/run_benchmark.py
 ```
 
-<br>
-<br>
-
 ## Batch analysis
 
 Upload a CSV of feedback and the dashboard returns the verdict distribution, compound-score histogram, mean sentiment per aspect, and the words that moved the batch most.
@@ -265,16 +238,11 @@ print(summary["label_shares"], summary["mean_compound"])
 
 The v1 API is preserved: `SentimentEngine().predict(text)` still returns `label` and `confidence` — now with the full evidence attached.
 
-<br>
-<br>
-
 ## Security posture
 
 The app accepts text and files from whoever is looking at it, and hands a CSV back.
 
 The guards match that threat model:
-
-<br>
 
 | Surface | Guard |
 |---|---|
@@ -286,12 +254,6 @@ The guards match that threat model:
 | Deserialization | None — no pickle, no eval, no exec anywhere; a test enforces this |
 | Determinism | Same text, same result, on any machine — no randomness in scoring |
 
-<br>
-<br>
-
-<br>
-<br>
-
 ## What changed in v2
 
 v1 loaded a DistilBERT pipeline through PyTorch and returned a label and a score.
@@ -299,9 +261,6 @@ v1 loaded a DistilBERT pipeline through PyTorch and returned a label and a score
 v2 replaces it with the transparent local engine above. The dependency tree shrinks to Streamlit, pandas and Plotly (pinned), cold starts are instant, and every number can be explained to the person who has to act on it.
 
 The trade is stated plainly in the benchmark: idioms and deep sarcasm belong to large models; auditability and determinism belong here.
-
-<br>
-<br>
 
 ## Scope
 
