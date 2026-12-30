@@ -1,0 +1,17 @@
+# Safe, non-secret Streamlit configuration.
+# Secrets, if ever needed, belong in .streamlit/secrets.toml (git-ignored)
+# or the hosting platform's secret store — never in this file.
+[server]
+headless = true
+maxUploadSize = 5
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#E4572E"
+backgroundColor = "#F3EEE4"
+secondaryBackgroundColor = "#FBF8F1"
+textColor = "#15120F"
+font = "sans serif"
