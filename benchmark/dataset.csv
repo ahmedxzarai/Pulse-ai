@@ -1,0 +1,221 @@
+text,label,category
+The service was excellent.,POSITIVE,plain
+The service was great.,POSITIVE,plain
+The service was terrible.,NEGATIVE,plain
+The service was dreadful.,NEGATIVE,plain
+The food was wonderful.,POSITIVE,plain
+The food was lovely.,POSITIVE,plain
+The food was awful.,NEGATIVE,plain
+The food was disappointing.,NEGATIVE,plain
+The room was fantastic.,POSITIVE,plain
+The room was impressive.,POSITIVE,plain
+The room was horrible.,NEGATIVE,plain
+The room was frustrating.,NEGATIVE,plain
+The app was great.,POSITIVE,plain
+The app was delightful.,POSITIVE,plain
+The app was dreadful.,NEGATIVE,plain
+The app was poor.,NEGATIVE,plain
+The delivery was lovely.,POSITIVE,plain
+The delivery was superb.,POSITIVE,plain
+The delivery was disappointing.,NEGATIVE,plain
+The delivery was unpleasant.,NEGATIVE,plain
+The support team was impressive.,POSITIVE,plain
+The support team was pleasant.,POSITIVE,plain
+The support team was frustrating.,NEGATIVE,plain
+The support team was mediocre.,NEGATIVE,plain
+The design was delightful.,POSITIVE,plain
+The design was brilliant.,POSITIVE,plain
+The design was poor.,NEGATIVE,plain
+The design was annoying.,NEGATIVE,plain
+The checkout was superb.,POSITIVE,plain
+The checkout was excellent.,POSITIVE,plain
+The checkout was unpleasant.,NEGATIVE,plain
+The checkout was terrible.,NEGATIVE,plain
+The hotel was pleasant.,POSITIVE,plain
+The hotel was wonderful.,POSITIVE,plain
+The hotel was mediocre.,NEGATIVE,plain
+The hotel was awful.,NEGATIVE,plain
+The interface was brilliant.,POSITIVE,plain
+The interface was fantastic.,POSITIVE,plain
+The interface was annoying.,NEGATIVE,plain
+The interface was horrible.,NEGATIVE,plain
+The office opens at nine and closes at five.,NEUTRAL,neutral_factual
+"The package contains a cable, a manual and a warranty card.",NEUTRAL,neutral_factual
+Our train leaves from platform four at noon.,NEUTRAL,neutral_factual
+The meeting is scheduled for Tuesday afternoon.,NEUTRAL,neutral_factual
+The report has twelve pages and three appendices.,NEUTRAL,neutral_factual
+She bought two tickets for the evening show.,NEUTRAL,neutral_factual
+The building has six floors and a basement garage.,NEUTRAL,neutral_factual
+Breakfast is served between seven and ten.,NEUTRAL,neutral_factual
+The update changes the settings menu layout.,NEUTRAL,neutral_factual
+He parked the car near the station entrance.,NEUTRAL,neutral_factual
+The recipe calls for two cups of flour.,NEUTRAL,neutral_factual
+Tickets can be collected at the front desk.,NEUTRAL,neutral_factual
+The library lends books for three weeks.,NEUTRAL,neutral_factual
+Our flight lands in Tunis in the evening.,NEUTRAL,neutral_factual
+"The form asks for a name, an address and a date.",NEUTRAL,neutral_factual
+The shop is on the corner of the main street.,NEUTRAL,neutral_factual
+Water boils at one hundred degrees at sea level.,NEUTRAL,neutral_factual
+The course runs for eight weeks in the spring.,NEUTRAL,neutral_factual
+Please attach the invoice to your message.,NEUTRAL,neutral_factual
+The museum is closed on Mondays.,NEUTRAL,neutral_factual
+How do I reset my password?,NEUTRAL,question
+Where is the nearest station?,NEUTRAL,question
+When does the next session start?,NEUTRAL,question
+Can I change my booking date?,NEUTRAL,question
+What time does check-in open?,NEUTRAL,question
+How long does delivery usually take?,NEUTRAL,question
+Is parking available near the hotel?,NEUTRAL,question
+Which documents do I need to bring?,NEUTRAL,question
+How do I update my email address?,NEUTRAL,question
+Where can I find the invoice?,NEUTRAL,question
+The service was not excellent.,NEGATIVE,negation
+The service was not terrible.,POSITIVE,negation
+I would not recommend the service.,NEGATIVE,negation
+No complaints about the service.,POSITIVE,negation
+The food was not wonderful.,NEGATIVE,negation
+The food was not awful.,POSITIVE,negation
+I would not recommend the food.,NEGATIVE,negation
+No complaints about the food.,POSITIVE,negation
+The room was not fantastic.,NEGATIVE,negation
+The room was not horrible.,POSITIVE,negation
+I would not recommend the room.,NEGATIVE,negation
+No complaints about the room.,POSITIVE,negation
+The app was not great.,NEGATIVE,negation
+The app was not dreadful.,POSITIVE,negation
+I would not recommend the app.,NEGATIVE,negation
+No complaints about the app.,POSITIVE,negation
+The delivery was not lovely.,NEGATIVE,negation
+The delivery was not disappointing.,POSITIVE,negation
+I would not recommend the delivery.,NEGATIVE,negation
+No complaints about the delivery.,POSITIVE,negation
+The support team was not impressive.,NEGATIVE,negation
+The support team was not frustrating.,POSITIVE,negation
+I would not recommend the support team.,NEGATIVE,negation
+No complaints about the support team.,POSITIVE,negation
+The design was not delightful.,NEGATIVE,negation
+The design was not poor.,POSITIVE,negation
+I would not recommend the design.,NEGATIVE,negation
+No complaints about the design.,POSITIVE,negation
+The checkout was not superb.,NEGATIVE,negation
+The checkout was not unpleasant.,POSITIVE,negation
+I would not recommend the checkout.,NEGATIVE,negation
+No complaints about the checkout.,POSITIVE,negation
+The hotel was not pleasant.,NEGATIVE,negation
+The hotel was not mediocre.,POSITIVE,negation
+I would not recommend the hotel.,NEGATIVE,negation
+No complaints about the hotel.,POSITIVE,negation
+The interface was not brilliant.,NEGATIVE,negation
+The interface was not annoying.,POSITIVE,negation
+I would not recommend the interface.,NEGATIVE,negation
+No complaints about the interface.,POSITIVE,negation
+The service was absolutely excellent!,POSITIVE,intensifier
+The service was extremely terrible.,NEGATIVE,intensifier
+The service was slightly terrible.,NEGATIVE,diminisher
+The service was somewhat excellent.,POSITIVE,diminisher
+The food was absolutely wonderful!,POSITIVE,intensifier
+The food was extremely awful.,NEGATIVE,intensifier
+The food was slightly awful.,NEGATIVE,diminisher
+The food was somewhat wonderful.,POSITIVE,diminisher
+The room was absolutely fantastic!,POSITIVE,intensifier
+The room was extremely horrible.,NEGATIVE,intensifier
+The room was slightly horrible.,NEGATIVE,diminisher
+The room was somewhat fantastic.,POSITIVE,diminisher
+The app was absolutely great!,POSITIVE,intensifier
+The app was extremely dreadful.,NEGATIVE,intensifier
+The app was slightly dreadful.,NEGATIVE,diminisher
+The app was somewhat great.,POSITIVE,diminisher
+The delivery was absolutely lovely!,POSITIVE,intensifier
+The delivery was extremely disappointing.,NEGATIVE,intensifier
+The delivery was slightly disappointing.,NEGATIVE,diminisher
+The delivery was somewhat lovely.,POSITIVE,diminisher
+The support team was absolutely impressive!,POSITIVE,intensifier
+The support team was extremely frustrating.,NEGATIVE,intensifier
+The support team was slightly frustrating.,NEGATIVE,diminisher
+The support team was somewhat impressive.,POSITIVE,diminisher
+The design was absolutely delightful!,POSITIVE,intensifier
+The design was extremely poor.,NEGATIVE,intensifier
+The design was slightly poor.,NEGATIVE,diminisher
+The design was somewhat delightful.,POSITIVE,diminisher
+The checkout was absolutely superb!,POSITIVE,intensifier
+The checkout was extremely unpleasant.,NEGATIVE,intensifier
+The checkout was slightly unpleasant.,NEGATIVE,diminisher
+The checkout was somewhat superb.,POSITIVE,diminisher
+The hotel was absolutely pleasant!,POSITIVE,intensifier
+The hotel was extremely mediocre.,NEGATIVE,intensifier
+The hotel was slightly mediocre.,NEGATIVE,diminisher
+The hotel was somewhat pleasant.,POSITIVE,diminisher
+The interface was absolutely brilliant!,POSITIVE,intensifier
+The interface was extremely annoying.,NEGATIVE,intensifier
+The interface was slightly annoying.,NEGATIVE,diminisher
+The interface was somewhat brilliant.,POSITIVE,diminisher
+"The service was excellent, but the delivery was terrible.",NEGATIVE,contrast
+"The service was terrible, but the delivery was excellent.",POSITIVE,contrast
+"Although the service was terrible, the delivery was excellent.",POSITIVE,contrast
+"The food was wonderful, but the support team was awful.",NEGATIVE,contrast
+"The food was awful, but the support team was wonderful.",POSITIVE,contrast
+"Although the food was awful, the support team was wonderful.",POSITIVE,contrast
+"The room was fantastic, but the design was horrible.",NEGATIVE,contrast
+"The room was horrible, but the design was fantastic.",POSITIVE,contrast
+"Although the room was horrible, the design was fantastic.",POSITIVE,contrast
+"The app was great, but the checkout was dreadful.",NEGATIVE,contrast
+"The app was dreadful, but the checkout was great.",POSITIVE,contrast
+"Although the app was dreadful, the checkout was great.",POSITIVE,contrast
+"The delivery was lovely, but the hotel was disappointing.",NEGATIVE,contrast
+"The delivery was disappointing, but the hotel was lovely.",POSITIVE,contrast
+"Although the delivery was disappointing, the hotel was lovely.",POSITIVE,contrast
+"The support team was impressive, but the interface was frustrating.",NEGATIVE,contrast
+"The support team was frustrating, but the interface was impressive.",POSITIVE,contrast
+"Although the support team was frustrating, the interface was impressive.",POSITIVE,contrast
+"The design was delightful, but the service was poor.",NEGATIVE,contrast
+"The design was poor, but the service was delightful.",POSITIVE,contrast
+"Although the design was poor, the service was delightful.",POSITIVE,contrast
+"The checkout was superb, but the food was unpleasant.",NEGATIVE,contrast
+"The checkout was unpleasant, but the food was superb.",POSITIVE,contrast
+"Although the checkout was unpleasant, the food was superb.",POSITIVE,contrast
+"The hotel was pleasant, but the room was mediocre.",NEGATIVE,contrast
+"The hotel was mediocre, but the room was pleasant.",POSITIVE,contrast
+"Although the hotel was mediocre, the room was pleasant.",POSITIVE,contrast
+"The interface was brilliant, but the app was annoying.",NEGATIVE,contrast
+"The interface was annoying, but the app was brilliant.",POSITIVE,contrast
+"Although the interface was annoying, the app was brilliant.",POSITIVE,contrast
+The service was good and the support team was bad.,NEUTRAL,mixed_balanced
+The food was good and the design was bad.,NEUTRAL,mixed_balanced
+The room was good and the checkout was bad.,NEUTRAL,mixed_balanced
+The app was good and the hotel was bad.,NEUTRAL,mixed_balanced
+The delivery was good and the interface was bad.,NEUTRAL,mixed_balanced
+The support team was good and the service was bad.,NEUTRAL,mixed_balanced
+The design was good and the food was bad.,NEUTRAL,mixed_balanced
+The checkout was good and the room was bad.,NEUTRAL,mixed_balanced
+The hotel was good and the app was bad.,NEUTRAL,mixed_balanced
+The interface was good and the delivery was bad.,NEUTRAL,mixed_balanced
+We arrived in the evening. The service was excellent and we left happy.,POSITIVE,multi_sentence
+We arrived in the evening. The service was terrible and we left disappointed.,NEGATIVE,multi_sentence
+We arrived in the evening. The food was wonderful and we left happy.,POSITIVE,multi_sentence
+We arrived in the evening. The food was awful and we left disappointed.,NEGATIVE,multi_sentence
+We arrived in the evening. The room was fantastic and we left happy.,POSITIVE,multi_sentence
+We arrived in the evening. The room was horrible and we left disappointed.,NEGATIVE,multi_sentence
+We arrived in the evening. The app was great and we left happy.,POSITIVE,multi_sentence
+We arrived in the evening. The app was dreadful and we left disappointed.,NEGATIVE,multi_sentence
+We arrived in the evening. The delivery was lovely and we left happy.,POSITIVE,multi_sentence
+We arrived in the evening. The delivery was disappointing and we left disappointed.,NEGATIVE,multi_sentence
+We arrived in the evening. The support team was impressive and we left happy.,POSITIVE,multi_sentence
+We arrived in the evening. The support team was frustrating and we left disappointed.,NEGATIVE,multi_sentence
+We arrived in the evening. The design was delightful and we left happy.,POSITIVE,multi_sentence
+We arrived in the evening. The design was poor and we left disappointed.,NEGATIVE,multi_sentence
+We arrived in the evening. The checkout was superb and we left happy.,POSITIVE,multi_sentence
+We arrived in the evening. The checkout was unpleasant and we left disappointed.,NEGATIVE,multi_sentence
+We arrived in the evening. The hotel was pleasant and we left happy.,POSITIVE,multi_sentence
+We arrived in the evening. The hotel was mediocre and we left disappointed.,NEGATIVE,multi_sentence
+We arrived in the evening. The interface was brilliant and we left happy.,POSITIVE,multi_sentence
+We arrived in the evening. The interface was annoying and we left disappointed.,NEGATIVE,multi_sentence
+The battery died after an hour.,NEGATIVE,idiom_hard
+It took forever to load.,NEGATIVE,idiom_hard
+The room was a shoebox.,NEGATIVE,idiom_hard
+The staff went the extra mile.,POSITIVE,idiom_hard
+"At this price, it was a steal.",POSITIVE,idiom_hard
+The new app is a breath of fresh air.,POSITIVE,idiom_hard
+The service left a bad taste.,NEGATIVE,idiom_hard
+Checkout was a breeze.,POSITIVE,idiom_hard
+Support left me hanging for days.,NEGATIVE,idiom_hard
+The food really hit the spot.,POSITIVE,idiom_hard

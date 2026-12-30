@@ -1,0 +1,221 @@
+text,label,category,predicted,compound,confidence,correct
+The service was excellent.,POSITIVE,plain,POSITIVE,0.7682,0.8638,True
+The service was great.,POSITIVE,plain,POSITIVE,0.7071,0.8455,True
+The service was terrible.,NEGATIVE,plain,NEGATIVE,-0.7498,0.8583,True
+The service was dreadful.,NEGATIVE,plain,NEGATIVE,-0.7399,0.8553,True
+The food was wonderful.,POSITIVE,plain,POSITIVE,0.7498,0.8583,True
+The food was lovely.,POSITIVE,plain,POSITIVE,0.6823,0.838,True
+The food was awful.,NEGATIVE,plain,NEGATIVE,-0.7498,0.8583,True
+The food was disappointing.,NEGATIVE,plain,NEGATIVE,-0.669,0.834,True
+The room was fantastic.,POSITIVE,plain,POSITIVE,0.7498,0.8583,True
+The room was impressive.,POSITIVE,plain,POSITIVE,0.7071,0.8455,True
+The room was horrible.,NEGATIVE,plain,NEGATIVE,-0.7498,0.8583,True
+The room was frustrating.,NEGATIVE,plain,NEGATIVE,-0.6823,0.838,True
+The app was great.,POSITIVE,plain,POSITIVE,0.7071,0.8455,True
+The app was delightful.,POSITIVE,plain,POSITIVE,0.7295,0.8522,True
+The app was dreadful.,NEGATIVE,plain,NEGATIVE,-0.7399,0.8553,True
+The app was poor.,NEGATIVE,plain,NEGATIVE,-0.6402,0.8254,True
+The delivery was lovely.,POSITIVE,plain,POSITIVE,0.6823,0.838,True
+The delivery was superb.,POSITIVE,plain,POSITIVE,0.7593,0.8611,True
+The delivery was disappointing.,NEGATIVE,plain,NEGATIVE,-0.669,0.834,True
+The delivery was unpleasant.,NEGATIVE,plain,NEGATIVE,-0.5843,0.8086,True
+The support team was impressive.,POSITIVE,plain,POSITIVE,0.7071,0.8455,True
+The support team was pleasant.,POSITIVE,plain,POSITIVE,0.6247,0.8207,True
+The support team was frustrating.,NEGATIVE,plain,NEGATIVE,-0.6823,0.838,True
+The support team was mediocre.,NEGATIVE,plain,NEGATIVE,-0.5351,0.7938,True
+The design was delightful.,POSITIVE,plain,POSITIVE,0.7295,0.8522,True
+The design was brilliant.,POSITIVE,plain,POSITIVE,0.7498,0.8583,True
+The design was poor.,NEGATIVE,plain,NEGATIVE,-0.6402,0.8254,True
+The design was annoying.,NEGATIVE,plain,NEGATIVE,-0.6549,0.8298,True
+The checkout was superb.,POSITIVE,plain,POSITIVE,0.7593,0.8611,True
+The checkout was excellent.,POSITIVE,plain,POSITIVE,0.7682,0.8638,True
+The checkout was unpleasant.,NEGATIVE,plain,NEGATIVE,-0.5843,0.8086,True
+The checkout was terrible.,NEGATIVE,plain,NEGATIVE,-0.7498,0.8583,True
+The hotel was pleasant.,POSITIVE,plain,POSITIVE,0.6247,0.8207,True
+The hotel was wonderful.,POSITIVE,plain,POSITIVE,0.7498,0.8583,True
+The hotel was mediocre.,NEGATIVE,plain,NEGATIVE,-0.5351,0.7938,True
+The hotel was awful.,NEGATIVE,plain,NEGATIVE,-0.7498,0.8583,True
+The interface was brilliant.,POSITIVE,plain,POSITIVE,0.7498,0.8583,True
+The interface was fantastic.,POSITIVE,plain,POSITIVE,0.7498,0.8583,True
+The interface was annoying.,NEGATIVE,plain,NEGATIVE,-0.6549,0.8298,True
+The interface was horrible.,NEGATIVE,plain,NEGATIVE,-0.7498,0.8583,True
+The office opens at nine and closes at five.,NEUTRAL,neutral_factual,NEUTRAL,0.0,0.52,True
+"The package contains a cable, a manual and a warranty card.",NEUTRAL,neutral_factual,NEUTRAL,0.0,0.52,True
+Our train leaves from platform four at noon.,NEUTRAL,neutral_factual,NEUTRAL,0.0,0.52,True
+The meeting is scheduled for Tuesday afternoon.,NEUTRAL,neutral_factual,NEUTRAL,0.0,0.52,True
+The report has twelve pages and three appendices.,NEUTRAL,neutral_factual,NEUTRAL,0.0,0.52,True
+She bought two tickets for the evening show.,NEUTRAL,neutral_factual,NEUTRAL,0.0,0.52,True
+The building has six floors and a basement garage.,NEUTRAL,neutral_factual,NEUTRAL,0.0,0.52,True
+Breakfast is served between seven and ten.,NEUTRAL,neutral_factual,NEUTRAL,0.0,0.52,True
+The update changes the settings menu layout.,NEUTRAL,neutral_factual,NEUTRAL,0.0,0.52,True
+He parked the car near the station entrance.,NEUTRAL,neutral_factual,NEUTRAL,0.0,0.52,True
+The recipe calls for two cups of flour.,NEUTRAL,neutral_factual,NEUTRAL,0.0,0.52,True
+Tickets can be collected at the front desk.,NEUTRAL,neutral_factual,NEUTRAL,0.0,0.52,True
+The library lends books for three weeks.,NEUTRAL,neutral_factual,NEUTRAL,0.0,0.52,True
+Our flight lands in Tunis in the evening.,NEUTRAL,neutral_factual,NEUTRAL,0.0,0.52,True
+"The form asks for a name, an address and a date.",NEUTRAL,neutral_factual,NEUTRAL,0.0,0.52,True
+The shop is on the corner of the main street.,NEUTRAL,neutral_factual,NEUTRAL,0.0,0.52,True
+Water boils at one hundred degrees at sea level.,NEUTRAL,neutral_factual,NEUTRAL,0.0,0.52,True
+The course runs for eight weeks in the spring.,NEUTRAL,neutral_factual,NEUTRAL,0.0,0.52,True
+Please attach the invoice to your message.,NEUTRAL,neutral_factual,NEUTRAL,0.0,0.52,True
+The museum is closed on Mondays.,NEUTRAL,neutral_factual,NEUTRAL,0.0,0.52,True
+How do I reset my password?,NEUTRAL,question,NEUTRAL,0.0,0.52,True
+Where is the nearest station?,NEUTRAL,question,NEUTRAL,0.0,0.52,True
+When does the next session start?,NEUTRAL,question,NEUTRAL,0.0,0.52,True
+Can I change my booking date?,NEUTRAL,question,NEUTRAL,0.0,0.52,True
+What time does check-in open?,NEUTRAL,question,NEUTRAL,0.0,0.52,True
+How long does delivery usually take?,NEUTRAL,question,NEUTRAL,0.0,0.52,True
+Is parking available near the hotel?,NEUTRAL,question,NEUTRAL,0.0,0.52,True
+Which documents do I need to bring?,NEUTRAL,question,NEUTRAL,0.0,0.52,True
+How do I update my email address?,NEUTRAL,question,NEUTRAL,0.0,0.52,True
+Where can I find the invoice?,NEUTRAL,question,NEUTRAL,0.0,0.52,True
+The service was not excellent.,NEGATIVE,negation,NEGATIVE,-0.7141,0.8476,True
+The service was not terrible.,POSITIVE,negation,POSITIVE,0.6938,0.8415,True
+I would not recommend the service.,NEGATIVE,negation,NEGATIVE,-0.5931,0.8113,True
+No complaints about the service.,POSITIVE,negation,POSITIVE,0.6549,0.8298,True
+The food was not wonderful.,NEGATIVE,negation,NEGATIVE,-0.6938,0.8415,True
+The food was not awful.,POSITIVE,negation,POSITIVE,0.6938,0.8415,True
+I would not recommend the food.,NEGATIVE,negation,NEGATIVE,-0.5931,0.8113,True
+No complaints about the food.,POSITIVE,negation,POSITIVE,0.6549,0.8298,True
+The room was not fantastic.,NEGATIVE,negation,NEGATIVE,-0.6938,0.8415,True
+The room was not horrible.,POSITIVE,negation,POSITIVE,0.6938,0.8415,True
+I would not recommend the room.,NEGATIVE,negation,NEGATIVE,-0.5931,0.8113,True
+No complaints about the room.,POSITIVE,negation,POSITIVE,0.6549,0.8298,True
+The app was not great.,NEGATIVE,negation,NEGATIVE,-0.6476,0.8276,True
+The app was not dreadful.,POSITIVE,negation,POSITIVE,0.683,0.8382,True
+I would not recommend the app.,NEGATIVE,negation,NEGATIVE,-0.5931,0.8113,True
+No complaints about the app.,POSITIVE,negation,POSITIVE,0.6549,0.8298,True
+The delivery was not lovely.,NEGATIVE,negation,NEGATIVE,-0.6215,0.8198,True
+The delivery was not disappointing.,POSITIVE,negation,POSITIVE,0.6076,0.8156,True
+I would not recommend the delivery.,NEGATIVE,negation,NEGATIVE,-0.5931,0.8113,True
+No complaints about the delivery.,POSITIVE,negation,POSITIVE,0.6549,0.8298,True
+The support team was not impressive.,NEGATIVE,negation,NEGATIVE,-0.6476,0.8276,True
+The support team was not frustrating.,POSITIVE,negation,POSITIVE,0.6215,0.8198,True
+I would not recommend the support team.,NEGATIVE,negation,NEGATIVE,-0.5931,0.8113,True
+No complaints about the support team.,POSITIVE,negation,POSITIVE,0.6549,0.8298,True
+The design was not delightful.,NEGATIVE,negation,NEGATIVE,-0.6717,0.8348,True
+The design was not poor.,POSITIVE,negation,POSITIVE,0.578,0.8067,True
+I would not recommend the design.,NEGATIVE,negation,NEGATIVE,-0.5931,0.8113,True
+No complaints about the design.,POSITIVE,negation,POSITIVE,0.6549,0.8298,True
+The checkout was not superb.,NEGATIVE,negation,NEGATIVE,-0.7041,0.8446,True
+The checkout was not unpleasant.,POSITIVE,negation,POSITIVE,0.522,0.7899,True
+I would not recommend the checkout.,NEGATIVE,negation,NEGATIVE,-0.5931,0.8113,True
+No complaints about the checkout.,POSITIVE,negation,POSITIVE,0.6549,0.8298,True
+The hotel was not pleasant.,NEGATIVE,negation,NEGATIVE,-0.5623,0.802,True
+The hotel was not mediocre.,POSITIVE,negation,POSITIVE,0.474,0.7755,True
+I would not recommend the hotel.,NEGATIVE,negation,NEGATIVE,-0.5931,0.8113,True
+No complaints about the hotel.,POSITIVE,negation,POSITIVE,0.6549,0.8298,True
+The interface was not brilliant.,NEGATIVE,negation,NEGATIVE,-0.6938,0.8415,True
+The interface was not annoying.,POSITIVE,negation,POSITIVE,0.5931,0.8113,True
+I would not recommend the interface.,NEGATIVE,negation,NEGATIVE,-0.5931,0.8113,True
+No complaints about the interface.,POSITIVE,negation,POSITIVE,0.6549,0.8298,True
+The service was absolutely excellent!,POSITIVE,intensifier,POSITIVE,0.9091,0.9061,True
+The service was extremely terrible.,NEGATIVE,intensifier,NEGATIVE,-0.8979,0.9027,True
+The service was slightly terrible.,NEGATIVE,diminisher,NEGATIVE,-0.529,0.792,True
+The service was somewhat excellent.,POSITIVE,diminisher,POSITIVE,0.6432,0.8263,True
+The food was absolutely wonderful!,POSITIVE,intensifier,POSITIVE,0.8997,0.9033,True
+The food was extremely awful.,NEGATIVE,intensifier,NEGATIVE,-0.8979,0.9027,True
+The food was slightly awful.,NEGATIVE,diminisher,NEGATIVE,-0.529,0.792,True
+The food was somewhat wonderful.,POSITIVE,diminisher,POSITIVE,0.6215,0.8198,True
+The room was absolutely fantastic!,POSITIVE,intensifier,POSITIVE,0.8997,0.9033,True
+The room was extremely horrible.,NEGATIVE,intensifier,NEGATIVE,-0.8979,0.9027,True
+The room was slightly horrible.,NEGATIVE,diminisher,NEGATIVE,-0.529,0.792,True
+The room was somewhat fantastic.,POSITIVE,diminisher,POSITIVE,0.6215,0.8198,True
+The app was absolutely great!,POSITIVE,intensifier,POSITIVE,0.8763,0.8962,True
+The app was extremely dreadful.,NEGATIVE,intensifier,NEGATIVE,-0.8926,0.9011,True
+The app was slightly dreadful.,NEGATIVE,diminisher,NEGATIVE,-0.5176,0.7886,True
+The app was somewhat great.,POSITIVE,diminisher,POSITIVE,0.5735,0.8054,True
+The delivery was absolutely lovely!,POSITIVE,intensifier,POSITIVE,0.8616,0.8918,True
+The delivery was extremely disappointing.,NEGATIVE,intensifier,NEGATIVE,-0.8509,0.8886,True
+The delivery was slightly disappointing.,NEGATIVE,diminisher,NEGATIVE,-0.4436,0.7664,True
+The delivery was somewhat lovely.,POSITIVE,diminisher,POSITIVE,0.5469,0.7974,True
+The support team was absolutely impressive!,POSITIVE,intensifier,POSITIVE,0.8763,0.8962,True
+The support team was extremely frustrating.,NEGATIVE,intensifier,NEGATIVE,-0.8593,0.8911,True
+The support team was slightly frustrating.,NEGATIVE,diminisher,NEGATIVE,-0.4567,0.7703,True
+The support team was somewhat impressive.,POSITIVE,diminisher,POSITIVE,0.5735,0.8054,True
+The design was absolutely delightful!,POSITIVE,intensifier,POSITIVE,0.8889,0.9,True
+The design was extremely poor.,NEGATIVE,intensifier,NEGATIVE,-0.8321,0.8829,True
+The design was slightly poor.,NEGATIVE,diminisher,NEGATIVE,-0.4167,0.7583,True
+The design was somewhat delightful.,POSITIVE,diminisher,POSITIVE,0.5983,0.8128,True
+The checkout was absolutely superb!,POSITIVE,intensifier,POSITIVE,0.9046,0.9047,True
+The checkout was extremely unpleasant.,NEGATIVE,intensifier,NEGATIVE,-0.7917,0.8708,True
+The checkout was slightly unpleasant.,NEGATIVE,diminisher,NEGATIVE,-0.3682,0.7438,True
+The checkout was somewhat superb.,POSITIVE,diminisher,POSITIVE,0.6325,0.8231,True
+The hotel was absolutely pleasant!,POSITIVE,intensifier,POSITIVE,0.8242,0.8806,True
+The hotel was extremely mediocre.,NEGATIVE,intensifier,NEGATIVE,-0.7518,0.8589,True
+The hotel was slightly mediocre.,NEGATIVE,diminisher,NEGATIVE,-0.3289,0.732,True
+The hotel was somewhat pleasant.,POSITIVE,diminisher,POSITIVE,0.4886,0.7799,True
+The interface was absolutely brilliant!,POSITIVE,intensifier,POSITIVE,0.8997,0.9033,True
+The interface was extremely annoying.,NEGATIVE,intensifier,NEGATIVE,-0.8419,0.8859,True
+The interface was slightly annoying.,NEGATIVE,diminisher,NEGATIVE,-0.4303,0.7624,True
+The interface was somewhat brilliant.,POSITIVE,diminisher,POSITIVE,0.6215,0.8198,True
+"The service was excellent, but the delivery was terrible.",NEGATIVE,contrast,NEGATIVE,-0.7555,0.82,True
+"The service was terrible, but the delivery was excellent.",POSITIVE,contrast,POSITIVE,0.7919,0.8352,True
+"Although the service was terrible, the delivery was excellent.",POSITIVE,contrast,POSITIVE,0.4614,0.7127,True
+"The food was wonderful, but the support team was awful.",NEGATIVE,contrast,NEGATIVE,-0.7656,0.8252,True
+"The food was awful, but the support team was wonderful.",POSITIVE,contrast,POSITIVE,0.7656,0.8252,True
+"Although the food was awful, the support team was wonderful.",POSITIVE,contrast,POSITIVE,0.4129,0.6955,True
+"The room was fantastic, but the design was horrible.",NEGATIVE,contrast,NEGATIVE,-0.7656,0.8252,True
+"The room was horrible, but the design was fantastic.",POSITIVE,contrast,POSITIVE,0.7656,0.8252,True
+"Although the room was horrible, the design was fantastic.",POSITIVE,contrast,POSITIVE,0.4129,0.6955,True
+"The app was great, but the checkout was dreadful.",NEGATIVE,contrast,NEGATIVE,-0.7708,0.8303,True
+"The app was dreadful, but the checkout was great.",POSITIVE,contrast,POSITIVE,0.7053,0.8034,True
+"Although the app was dreadful, the checkout was great.",POSITIVE,contrast,POSITIVE,0.3219,0.6637,True
+"The delivery was lovely, but the hotel was disappointing.",NEGATIVE,contrast,NEGATIVE,-0.6797,0.798,True
+"The delivery was disappointing, but the hotel was lovely.",POSITIVE,contrast,POSITIVE,0.7065,0.8088,True
+"Although the delivery was disappointing, the hotel was lovely.",POSITIVE,contrast,POSITIVE,0.366,0.6832,True
+"The support team was impressive, but the interface was frustrating.",NEGATIVE,contrast,NEGATIVE,-0.6862,0.7987,True
+"The support team was frustrating, but the interface was impressive.",POSITIVE,contrast,POSITIVE,0.7358,0.8188,True
+"Although the support team was frustrating, the interface was impressive.",POSITIVE,contrast,POSITIVE,0.4027,0.6957,True
+"The design was delightful, but the service was poor.",NEGATIVE,contrast,NEGATIVE,-0.5983,0.765,True
+"The design was poor, but the service was delightful.",POSITIVE,contrast,POSITIVE,0.7805,0.8385,True
+"Although the design was poor, the service was delightful.",POSITIVE,contrast,POSITIVE,0.493,0.7307,True
+"The checkout was superb, but the food was unpleasant.",NEGATIVE,contrast,NEGATIVE,-0.4546,0.7115,True
+"The checkout was unpleasant, but the food was superb.",POSITIVE,contrast,POSITIVE,0.8269,0.8597,True
+"Although the checkout was unpleasant, the food was superb.",POSITIVE,contrast,POSITIVE,0.5921,0.7702,True
+"The hotel was pleasant, but the room was mediocre.",NEGATIVE,contrast,NEGATIVE,-0.4974,0.7353,True
+"The hotel was mediocre, but the room was pleasant.",POSITIVE,contrast,POSITIVE,0.6817,0.8084,True
+"Although the hotel was mediocre, the room was pleasant.",POSITIVE,contrast,POSITIVE,0.3872,0.6984,True
+"The interface was brilliant, but the app was annoying.",NEGATIVE,contrast,NEGATIVE,-0.6068,0.7667,True
+"The interface was annoying, but the app was brilliant.",POSITIVE,contrast,POSITIVE,0.8007,0.8453,True
+"Although the interface was annoying, the app was brilliant.",POSITIVE,contrast,POSITIVE,0.5228,0.7406,True
+The service was good and the support team was bad.,NEUTRAL,mixed_balanced,NEUTRAL,-0.0333,0.5587,True
+The food was good and the design was bad.,NEUTRAL,mixed_balanced,NEUTRAL,-0.0333,0.5587,True
+The room was good and the checkout was bad.,NEUTRAL,mixed_balanced,NEUTRAL,-0.0333,0.5587,True
+The app was good and the hotel was bad.,NEUTRAL,mixed_balanced,NEUTRAL,-0.0333,0.5587,True
+The delivery was good and the interface was bad.,NEUTRAL,mixed_balanced,NEUTRAL,-0.0333,0.5587,True
+The support team was good and the service was bad.,NEUTRAL,mixed_balanced,NEUTRAL,-0.0333,0.5587,True
+The design was good and the food was bad.,NEUTRAL,mixed_balanced,NEUTRAL,-0.0333,0.5587,True
+The checkout was good and the room was bad.,NEUTRAL,mixed_balanced,NEUTRAL,-0.0333,0.5587,True
+The hotel was good and the app was bad.,NEUTRAL,mixed_balanced,NEUTRAL,-0.0333,0.5587,True
+The interface was good and the delivery was bad.,NEUTRAL,mixed_balanced,NEUTRAL,-0.0333,0.5587,True
+We arrived in the evening. The service was excellent and we left happy.,POSITIVE,multi_sentence,POSITIVE,0.9318,0.9395,True
+We arrived in the evening. The service was terrible and we left disappointed.,NEGATIVE,multi_sentence,NEGATIVE,-0.8529,0.883,True
+We arrived in the evening. The food was wonderful and we left happy.,POSITIVE,multi_sentence,POSITIVE,0.9285,0.9385,True
+We arrived in the evening. The food was awful and we left disappointed.,NEGATIVE,multi_sentence,NEGATIVE,-0.8529,0.883,True
+We arrived in the evening. The room was fantastic and we left happy.,POSITIVE,multi_sentence,POSITIVE,0.9285,0.9385,True
+We arrived in the evening. The room was horrible and we left disappointed.,NEGATIVE,multi_sentence,NEGATIVE,-0.8529,0.883,True
+We arrived in the evening. The app was great and we left happy.,POSITIVE,multi_sentence,POSITIVE,0.9211,0.9363,True
+We arrived in the evening. The app was dreadful and we left disappointed.,NEGATIVE,multi_sentence,NEGATIVE,-0.848,0.8811,True
+We arrived in the evening. The delivery was lovely and we left happy.,POSITIVE,multi_sentence,POSITIVE,0.9171,0.9351,True
+We arrived in the evening. The delivery was disappointing and we left disappointed.,NEGATIVE,multi_sentence,NEGATIVE,-0.8137,0.8678,True
+We arrived in the evening. The support team was impressive and we left happy.,POSITIVE,multi_sentence,POSITIVE,0.9211,0.9363,True
+We arrived in the evening. The support team was frustrating and we left disappointed.,NEGATIVE,multi_sentence,NEGATIVE,-0.8201,0.8702,True
+We arrived in the evening. The design was delightful and we left happy.,POSITIVE,multi_sentence,POSITIVE,0.9249,0.9375,True
+We arrived in the evening. The design was poor and we left disappointed.,NEGATIVE,multi_sentence,NEGATIVE,-0.8,0.8625,True
+We arrived in the evening. The checkout was superb and we left happy.,POSITIVE,multi_sentence,POSITIVE,0.9302,0.939,True
+We arrived in the evening. The checkout was unpleasant and we left disappointed.,NEGATIVE,multi_sentence,NEGATIVE,-0.7734,0.8524,True
+We arrived in the evening. The hotel was pleasant and we left happy.,POSITIVE,multi_sentence,POSITIVE,0.908,0.9324,True
+We arrived in the evening. The hotel was mediocre and we left disappointed.,NEGATIVE,multi_sentence,NEGATIVE,-0.7498,0.8436,True
+We arrived in the evening. The interface was brilliant and we left happy.,POSITIVE,multi_sentence,POSITIVE,0.9285,0.9385,True
+We arrived in the evening. The interface was annoying and we left disappointed.,NEGATIVE,multi_sentence,NEGATIVE,-0.807,0.8652,True
+The battery died after an hour.,NEGATIVE,idiom_hard,NEUTRAL,0.0,0.52,False
+It took forever to load.,NEGATIVE,idiom_hard,NEUTRAL,0.0,0.52,False
+The room was a shoebox.,NEGATIVE,idiom_hard,NEUTRAL,0.0,0.52,False
+The staff went the extra mile.,POSITIVE,idiom_hard,POSITIVE,0.2272,0.7015,True
+"At this price, it was a steal.",POSITIVE,idiom_hard,NEUTRAL,0.0,0.52,False
+The new app is a breath of fresh air.,POSITIVE,idiom_hard,POSITIVE,0.6549,0.8431,True
+The service left a bad taste.,NEGATIVE,idiom_hard,NEGATIVE,-0.6402,0.8254,True
+Checkout was a breeze.,POSITIVE,idiom_hard,NEUTRAL,0.0,0.52,False
+Support left me hanging for days.,NEGATIVE,idiom_hard,NEUTRAL,0.0,0.52,False
+The food really hit the spot.,POSITIVE,idiom_hard,NEUTRAL,0.0,0.52,False

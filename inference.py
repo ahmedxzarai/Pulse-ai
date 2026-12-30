@@ -1,28 +1,12 @@
-from transformers import pipeline
-import torch
+"""Back-compatible entry point.
 
-class SentimentEngine:
-    def __init__(self):
-        # Hardware acceleration check
-        self.device = 0 if torch.cuda.is_available() else -1
-        self.classifier = pipeline(
-            "sentiment-analysis",
-            model="distilbert-base-uncased-finetuned-sst-2-english",
-            device=self.device
-        )
+v1 loaded a DistilBERT pipeline (a several-hundred-megabyte download)
+and returned only a label and a score.  v2 keeps the same class and
+method names — ``SentimentEngine.predict`` / ``predict_batch`` — but
+runs a transparent local engine: no download, no network, no API key,
+and every result carries its evidence.  See ``pulse/engine.py``.
+"""
 
-    def predict(self, text: str) -> dict:
-        """Analyze a single string."""
-        result = self.classifier(text)[0]
-        return {
-            "label": result["label"],
-            "confidence": float(result["score"])
-        }
+from pulse.engine import SentimentEngine
 
-    def predict_batch(self, texts: list) -> list:
-        """Analyze a list of strings efficiently."""
-        results = self.classifier(texts)
-        return [
-            {"label": r["label"], "confidence": float(r["score"])} 
-            for r in results
-        ]
+__all__ = ["SentimentEngine"]

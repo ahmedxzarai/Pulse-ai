@@ -1,0 +1,121 @@
+{
+  "dataset": "synthetic, template-generated, label known by construction",
+  "n_examples": 220,
+  "label_distribution": {
+    "POSITIVE": 95,
+    "NEGATIVE": 85,
+    "NEUTRAL": 40
+  },
+  "accuracy": 0.9682,
+  "macro_f1": 0.9598,
+  "per_class": {
+    "POSITIVE": {
+      "precision": 1.0,
+      "recall": 0.9684,
+      "f1": 0.984,
+      "support": 95
+    },
+    "NEUTRAL": {
+      "precision": 0.8511,
+      "recall": 1.0,
+      "f1": 0.9195,
+      "support": 40
+    },
+    "NEGATIVE": {
+      "precision": 1.0,
+      "recall": 0.9529,
+      "f1": 0.9759,
+      "support": 85
+    }
+  },
+  "confusion_matrix": {
+    "POSITIVE": {
+      "POSITIVE": 92,
+      "NEUTRAL": 3,
+      "NEGATIVE": 0
+    },
+    "NEUTRAL": {
+      "POSITIVE": 0,
+      "NEUTRAL": 40,
+      "NEGATIVE": 0
+    },
+    "NEGATIVE": {
+      "POSITIVE": 0,
+      "NEUTRAL": 4,
+      "NEGATIVE": 81
+    }
+  },
+  "category_accuracy": {
+    "contrast": {
+      "accuracy": 1.0,
+      "n": 30
+    },
+    "diminisher": {
+      "accuracy": 1.0,
+      "n": 20
+    },
+    "idiom_hard": {
+      "accuracy": 0.3,
+      "n": 10
+    },
+    "intensifier": {
+      "accuracy": 1.0,
+      "n": 20
+    },
+    "mixed_balanced": {
+      "accuracy": 1.0,
+      "n": 10
+    },
+    "multi_sentence": {
+      "accuracy": 1.0,
+      "n": 20
+    },
+    "negation": {
+      "accuracy": 1.0,
+      "n": 40
+    },
+    "neutral_factual": {
+      "accuracy": 1.0,
+      "n": 20
+    },
+    "plain": {
+      "accuracy": 1.0,
+      "n": 40
+    },
+    "question": {
+      "accuracy": 1.0,
+      "n": 10
+    }
+  },
+  "calibration": [
+    {
+      "bin": "0.50-0.65",
+      "n": 47,
+      "mean_confidence": 0.5282,
+      "observed_accuracy": 0.8511
+    },
+    {
+      "bin": "0.65-0.80",
+      "n": 33,
+      "mean_confidence": 0.7512,
+      "observed_accuracy": 1.0
+    },
+    {
+      "bin": "0.80-0.90",
+      "n": 120,
+      "mean_confidence": 0.84,
+      "observed_accuracy": 1.0
+    },
+    {
+      "bin": "0.90-1.00",
+      "n": 20,
+      "mean_confidence": 0.9201,
+      "observed_accuracy": 1.0
+    }
+  ],
+  "mean_confidence": 0.7673,
+  "environment_dependent": {
+    "median_latency_ms_per_text": 0.173,
+    "note": "Latency depends on the machine; all other figures are deterministic."
+  }
+}
